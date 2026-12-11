@@ -1,15 +1,34 @@
-# Kagi Maps for Android (WebView wrapper)
+# Kagi Maps for Android
 
-A tiny Android app that opens `https://kagi.com/maps` in a full-screen WebView.
+A lightweight Android wrapper for [Kagi Maps](https://kagi.com/maps).
 
-## Build
-Open this folder in Android Studio (Jellyfish or newer), let Gradle sync, then choose **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+## Features
 
-Or push this project to a GitHub repository and run the **Build APK** workflow under Actions. Download the `kagi-maps-debug-apk` artifact.
+- Full-screen map experience.
+- Android location permission and geolocation support.
+- JavaScript and DOM storage enabled.
+- Kagi subdomains remain inside the app.
+- External links open in the default browser.
+- Minimal interface with no unnecessary features.
+
+## Requirements
+
+- Android device with Android System WebView.
+- Internet connection.
+
+## Installation
+
+Download the latest APK from the [Releases](../../releases) page and install it on your Android device.
+
+## Building
+
+1. Clone the repository.
+2. Open the project in Android Studio (Jellyfish or newer).
+3. Allow Gradle to sync.
+4. Select **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
+
+Alternatively, push the project to GitHub and run the **Build APK** workflow under Actions. The resulting debug APK will be available as a workflow artifact.
 
 ## Notes
-- JavaScript and DOM storage are enabled for the Maps web app.
-- Android location permission is requested when Kagi Maps asks for geolocation.
-- Links to other websites open in the browser; Kagi subdomains remain in the app.
-- This is a WebView wrapper, not a native maps client. It requires internet access and a working Android System WebView.
-- The debug APK from the workflow is installable but not a Play Store release.
+
+This is a WebView wrapper, not a native maps client. It requires an internet connection and a working Android System WebView.
