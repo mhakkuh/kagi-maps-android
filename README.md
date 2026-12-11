@@ -1,8 +1,15 @@
+
+<div align="center">
+
 # Kagi Maps for Android
 
-\<p align="center">   \<img src="app/src/main/res/drawable-nodpi/kagi_maps_splash.png" alt="Kagi Maps" width="320"> \</p>
+<img src="https://raw.githubusercontent.com/mhakkuh/kagi-maps-android/main/app/src/main/res/drawable-nodpi/kagi_maps_splash.png" alt="Kagi Maps" width="240">
 
 A lightweight Android wrapper for [Kagi Maps](https://kagi.com/maps).
+
+</div>
+
+
 
 ## Features
 
