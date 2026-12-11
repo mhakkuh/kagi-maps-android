@@ -9,12 +9,11 @@ A lightweight Android wrapper for [Kagi Maps](https://kagi.com/maps).
 - JavaScript and DOM storage enabled.
 - Kagi subdomains remain inside the app.
 - External links open in the default browser.
-- Minimal interface with no unnecessary features.
 
 ## Requirements
 
-- Android device with Android System WebView.
-- Internet connection.
+- An Android device with Android System WebView.
+- Active internet connection.
 
 ## Installation
 
@@ -31,4 +30,5 @@ Alternatively, push the project to GitHub and run the **Build APK** workflow und
 
 ## Notes
 
-This is a WebView wrapper, not a native maps client. It requires an internet connection and a working Android System WebView.
+I only have a handful of devices to test this on. If you find any bugs or glitches, be sure to report them!
+Always include the exact device you are using when you are reporting issues.
