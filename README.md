@@ -1,13 +1,15 @@
 # Kagi Maps for Android
 
+\<p align="center">   \<img src="app/src/main/res/drawable-nodpi/kagi_maps_splash.png" alt="Kagi Maps" width="320"> \</p>
+
 A lightweight Android wrapper for [Kagi Maps](https://kagi.com/maps).
 
 ## Features
 
 - Full-screen map experience.
-- Android location permission and geolocation support.
+- Native Android location permission and geolocation support.
 - JavaScript and DOM storage enabled.
-- Kagi subdomains remain inside the app.
+- Kagi subdomains stay within the app.
 - External links open in the default browser.
 
 ## Requirements
@@ -26,9 +28,10 @@ Download the latest APK from the [Releases](../../releases) page and install it 
 3. Allow Gradle to sync.
 4. Select **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
-Alternatively, push the project to GitHub and run the **Build APK** workflow under Actions. The resulting debug APK will be available as a workflow artifact.
+Alternatively, run the **Build APK** workflow under GitHub Actions. The resulting debug APK will be available as a workflow artifact.
 
 ## Notes
 
-I only have a handful of devices to test this on. If you find any bugs or glitches, be sure to report them!
-Always include the exact device you are using when you are reporting issues.
+I only have a handful of devices to test this on. If you encounter any bugs or glitches, please report them!
+
+When reporting an issue, always include the exact device model and Android version you're using.
