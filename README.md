@@ -13,7 +13,7 @@ A lightweight Android wrapper for [Kagi Maps](https://kagi.com/maps).
 ## Requirements
 
 - An Android device with Android System WebView.
-- Active internet connection.
+- An active internet connection.
 
 ## Installation
 
